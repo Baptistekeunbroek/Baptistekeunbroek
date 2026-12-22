@@ -2,27 +2,27 @@
 <div align="center">
   <h1>Hi there 👋, I’m <a href="https://github.com/Baptistekeunbroek"><img src="./assets/name.svg" alt="Baptiste Keunebroek" height="36" /></a></h1>
   <h3>💻 AI Engineer</h3>
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="coding gif"/>
+  <img src="https://media.giphy.com/media/5eLDrEaRGHegx2FeF2/giphy.gif" width="220" alt="Pixel developer coding at a desk"/>
 </div>
 
 ---
 
-<!-- BADGES -->
+<!-- BUTTONS -->
 <div align="center">
   <a href="https://baptistekeunebroek.com/">
-    <img src="https://img.shields.io/badge/Portfolio-0078FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Badge"/>
+    <img src="./assets/buttons/portfolio.svg" alt="Portfolio" height="36"/>
   </a>
   <a href="https://baptistekeunebroek.com/AI_Engineer_Baptiste_Keunebroek_CV.pdf">
-    <img src="https://img.shields.io/badge/CV-0B5ED7?style=for-the-badge&logo=googledocs&logoColor=white" alt="CV Badge"/>
+    <img src="./assets/buttons/cv.svg" alt="CV" height="36"/>
   </a>
   <a href="https://www.linkedin.com/in/baptiste-keunebroek-95a2ab194/?originalSubdomain=fr">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmZmZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn Badge"/>
+    <img src="./assets/buttons/linkedin.svg" alt="LinkedIn" height="36"/>
   </a>
   <a href="mailto:baptiste.keunebroek@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
+    <img src="./assets/buttons/email.svg" alt="Email" height="36"/>
   </a>
   <a href="https://github.com/Baptistekeunbroek">
-    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
+    <img src="./assets/buttons/github.svg" alt="GitHub" height="36"/>
   </a>
 
   <br><br>
@@ -54,15 +54,14 @@ I build AI voice agents that hold real phone conversations, and the tools to tes
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctypescript%2Ctailwind%2Chtml%2Ccss&theme=light" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctypescript%2Ctailwind%2Chtml%2Ccss&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,tailwind,html,css&theme=dark" alt="Frontend" />
-  </picture>
-  <img src="https://img.shields.io/badge/React_Native-0078FF?style=flat&logo=react&logoColor=white" alt="React Native" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,tailwind,html,css&theme=dark" alt="React, Next.js, TypeScript, Tailwind, HTML, CSS" />
+  </picture> <img src="./assets/icons/react-native.svg" alt="React Native" width="48" height="48" />
 
 **Backend and Database:**  
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=firebase%2Cnodejs%2Cexpress%2Cpython%2Cjava%2Cmongodb%2Cpostgres&theme=light" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=firebase%2Cnodejs%2Cexpress%2Cpython%2Cjava%2Cmongodb%2Cpostgres&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=firebase,nodejs,express,python,java,mongodb,postgres&theme=dark" alt="Backend and Database" />
+    <img src="https://skillicons.dev/icons?i=firebase,nodejs,express,python,java,mongodb,postgres&theme=dark" alt="Firebase, Node.js, Express, Python, Java, MongoDB, PostgreSQL" />
   </picture>
 
 **Voice AI and LLM engineering:**  
@@ -72,9 +71,8 @@ I build AI voice agents that hold real phone conversations, and the tools to tes
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cfigma%2Cvscode%2Cpostman%2Cgrafana&theme=light" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cfigma%2Cvscode%2Cpostman%2Cgrafana&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,postman,grafana&theme=dark" alt="Tools and monitoring" />
-  </picture>
-  <img src="https://img.shields.io/badge/Expo-0078FF?style=flat&logo=expo&logoColor=white" alt="Expo" />
+    <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,postman,grafana&theme=dark" alt="Git, GitHub, Figma, VS Code, Postman, Grafana" />
+  </picture> <img src="./assets/icons/expo.svg" alt="Expo" width="48" height="48" />
 
 </div>
 

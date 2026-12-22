@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="36" viewBox="0 0 84 36" role="img" aria-label="CV">
+  <rect x="0.5" y="0.5" width="83" height="35" rx="18" fill="#3B82F6"/>
+  <g transform="translate(12 8) scale(0.83)" fill="#ffffff">
+    <path d="M7 2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm6 1.5V8h4.5L13 3.5zM8 12h8v1.6H8V12zm0 3.2h8V17H8v-1.8z"/>
+  </g>
+  <text x="40" y="23" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="650">CV</text>
+</svg>
