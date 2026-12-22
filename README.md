@@ -47,14 +47,17 @@ I build AI voice agents that hold real phone conversations, and the tools to tes
 
 <div align="center">
   
-**Full-stack:**  
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,nodejs,express,python,mongodb,postgres" />
+**Frontend:**  
+<img src="https://skillicons.dev/icons?i=react,reactnative,nextjs,typescript,tailwind,html,css" />
+
+**Backend and Database:**  
+<img src="https://skillicons.dev/icons?i=firebase,nodejs,express,python,java,mongodb,postgres" />
 
 **Voice AI and LLM engineering:**  
 LiveKit Agents, Vapi, Pipecat, Twilio, Deepgram, ElevenLabs, OpenAI, Anthropic, Gemini, OpenRouter, MCP
 
 **Tools and monitoring:**  
-<img src="https://skillicons.dev/icons?i=git,github,vscode,grafana" />
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,postman,expo,grafana" />
 
 </div>
 
