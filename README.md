@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
   <h1>Hi there 👋, I'm <span style="color:#0078ff">Baptiste Keunebroek</span></h1>
-  <h3>💻 Software Engineer | AI Engineer</h3>
+  <h3>💻 AI Engineer</h3>
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="coding gif"/>
 </div>
 
@@ -9,6 +9,9 @@
 
 <!-- BADGES -->
 <div align="center">
+  <a href="https://baptistekeunebroek.com/">
+    <img src="https://img.shields.io/badge/Portfolio-0078FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Badge"/>
+  </a>
   <a href="https://www.linkedin.com/in/baptiste-keunebroek-95a2ab194/?originalSubdomain=fr">
     <img src="https://img.shields.io/badge/LinkedIn-0078D4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
@@ -27,15 +30,16 @@
 
 ### 👨‍💻 About Me
 
-I’m a **French software engineer** 🇫🇷 passionate about building useful and creative apps.  
-I love designing scalable architectures, experimenting with new technologies, and turning ideas into real products.
+I’m a **French AI Engineer** 🇫🇷 based in Oslo.  
+I build AI voice agents that hold real phone conversations, and the tools to test, evaluate and ship them safely.
 
 🎓 Graduated from [**Efrei Paris**](https://www.efrei.fr)  
-💬 I speak **French (native)**, **English (fluent)**, and I’m learning **Norwegian 🇳🇴**  
-🌱 Currently building the coolest **voice agents** with **Corafone** !
+💬 I speak **French (native)**, **English (fluent, C1)**, **German (A1)**, and **Norwegian (A1)**  
+🌱 Currently building **voice agents** as an AI Engineer at **Corafone**
 
-📄 You can find my resume [**here**](https://www.linkedin.com/in/baptiste-keunebroek-95a2ab194/details/featured/1732271353691/single-media-viewer/?profileId=ACoAAC2bEZYBT2qQCet0nr_jx_Rm0Qew2kyGX5I)  
-📫 Feel free to reach out — I’m always open to new collaborations!
+🌐 Portfolio: [**baptistekeunebroek.com**](https://baptistekeunebroek.com/)  
+📄 You can find my resume [**here**](https://baptistekeunebroek.com/AI_Engineer_Baptiste_Keunebroek_CV.pdf)  
+📫 Feel free to reach out. I’m open to AI engineering roles, collaborations and interesting conversations.
 
 ---
 
@@ -46,11 +50,14 @@ I love designing scalable architectures, experimenting with new technologies, an
 **Frontend:**  
 <img src="https://skillicons.dev/icons?i=react,reactnative,nextjs,typescript,tailwind,html,css" />
 
-**Backend & Database:**  
-<img src="https://skillicons.dev/icons?i=firebase,nodejs,express,python,java" />
+**Backend and Database:**  
+<img src="https://skillicons.dev/icons?i=firebase,nodejs,express,python,java,mongodb,postgres" />
 
-**Tools & Cloud:**  
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,postman,expo" />
+**Voice AI and LLM engineering:**  
+LiveKit Agents, Vapi, Pipecat, Twilio, Deepgram, ElevenLabs, OpenAI, Anthropic, Gemini, OpenRouter, MCP
+
+**Tools and monitoring:**  
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,postman,expo,grafana" />
 
 </div>
 
