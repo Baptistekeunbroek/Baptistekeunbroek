@@ -33,7 +33,7 @@
 
 ### 👨‍💻 About Me
 
-I’m a **French AI Engineer** 🇫🇷 based in Oslo.  
+I’m a **French AI Engineer** 🇫🇷 based in Oslo 🇳🇴.  
 I build AI voice agents that hold real phone conversations, and the tools to test, evaluate and ship them safely.
 
 🎓 Graduated from [**Efrei Paris**](https://www.efrei.fr)  
